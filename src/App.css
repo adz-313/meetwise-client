@@ -1,0 +1,33 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.container {
+  min-height: 100vh;
+  width: 100vw;
+}
+
+.div1 {
+  width: 100vw;
+  height: 50vh;
+}
+
+.row-below {
+  display: flex;
+  width: 100vw;
+}
+
+.div2 {
+  width: 50vw;
+  height: auto;
+  padding: 0 20px 0 20px;
+}
+
+.div3 {
+  width: 50vw;
+  height: auto;
+  padding: 0 20px 0 20px;
+}
